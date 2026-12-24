@@ -8,7 +8,9 @@ from unittest import mock
 
 try:
     from streamlit.testing.v1 import AppTest
-    HAS_STREAMLIT = True
+    # AppTest.file_uploader exists only in newer Streamlit; the app
+    # itself runs on the declared minimum, these UI tests need more.
+    HAS_STREAMLIT = hasattr(AppTest, "file_uploader")
 except ImportError:
     HAS_STREAMLIT = False
 
@@ -19,7 +21,8 @@ CSV_B = (b"city,email,amount\nPune,a@x.com,100\n"
          b"pune ,bad,200\nGoa,c@x.com,300\n")
 
 
-@unittest.skipUnless(HAS_STREAMLIT, "streamlit not installed")
+@unittest.skipUnless(HAS_STREAMLIT,
+                     "streamlit AppTest too old for UI tests")
 class TestStreamlitUI(unittest.TestCase):
     def run_app(self):
         at = AppTest.from_file(APP, default_timeout=60).run()

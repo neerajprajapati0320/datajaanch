@@ -39,6 +39,14 @@ def sample_df(rows=200):
     })
 
 
+def _pyarrow_importable():
+    try:
+        import pyarrow  # noqa: F401
+        return True
+    except Exception:
+        return False
+
+
 class TestDuckDB(unittest.TestCase):
     @unittest.skipUnless(duckdb_available(), "duckdb not installed")
     def test_profile_csv_and_parquet(self):
@@ -58,8 +66,9 @@ class TestDuckDB(unittest.TestCase):
                 self.assertEqual(amount["missing"], 1)
 
     @unittest.skipUnless(
-        __import__("importlib").util.find_spec("pyarrow"),
-        "pyarrow not installed")
+        __import__("importlib").util.find_spec("pyarrow")
+        and _pyarrow_importable(),
+        "pyarrow not installed or incompatible with numpy")
     def test_parquet_upload_reading(self):
         buffer = io.BytesIO()
         sample_df(10).to_parquet(buffer, index=False)
