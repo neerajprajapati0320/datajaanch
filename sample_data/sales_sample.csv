@@ -1,0 +1,65 @@
+order_id,customer_name,email,city,product,quantity,amount,order_date,source
+1001,Customer 1,customer1@example.com,Mumbai,Laptop,3,8524,2026-11-08,Store
+1002,Customer 2,customer2@example.com,Delhi,Laptop,5,3348,2026-11-19,Store
+1003,Customer 3,not-an-email,Bangalore,Laptop,1,3570,2026-11-07,Store
+1004,Customer 4,customer4@example.com,mumbai ,Monitor,5,1369,2026-11-18,Store
+1005,Customer 5,customer5@example.com,Delhi,Monitor,4,-1500,2026-11-15,Store
+1006,,customer6@example.com,Chennai,Headphones,1,5731,2026-11-23,Store
+1007,Customer 7,customer7@example.com,Bangalore,Headphones,3,5594,2027-05-01,Store
+1008,Customer 8,missing-at.example.com,Pune,Laptop,1,12949,2026-11-04,Store
+1009,,customer9@example.com,Pune,Headphones,5,9167,2026-11-26,Store
+1010,Customer 10,customer10@example.com,Mumbai,Keyboard,5,950000,2026-11-13,Store
+1011,Customer 11,customer11@example.com,Mumbai,Monitor,3,12350,2026-11-19,Store
+1012,Customer 12,customer12@example.com,MUMBAI,Laptop,1,7967,2026-11-25,Store
+1013,Customer 13,bad-email,Pune,Laptop,2,3809,2026-11-13,Store
+1014,Customer 14,,Pune,Keyboard,3,5829,2026-11-12,Store
+1015,Customer 15,customer15@example.com,pune,Phone,3,2839,2026-11-20,Store
+1016,Customer 16,customer16@example.com,delhi,Monitor,2,5854,2026-11-15,Store
+1017,Customer 17,customer17@example.com,Bangalore,Headphones,5,-200,2026-11-22,Store
+1018,Customer 18,customer18@example.com,Pune,Laptop,2,1551,not-a-date,Store
+1019,,customer19@example.com,Pune,Keyboard,3,2668,2026-11-07,Store
+1020,Customer 20,customer20@example.com,Chennai,N/A,2,16858,2026-11-13,Store
+1021,Customer 21,customer21@example.com,Bangalore,Phone,3,5075,2026-11-08,Store
+1022,Customer 22,customer22@example.com,N/A,Monitor,3,19655,2026-11-14,Store
+1023,Customer 23,bad-email,Chennai,Keyboard,3,7686,2026-11-05,Store
+1024,Customer 24,customer24@example.com,Chennai,Keyboard,1,2043,2026-11-28,Store
+1025,Customer 25,customer25@example.com,CHENNAI,Phone,2,14333,2026-11-20,Store
+1026,Customer 26,customer26@example.com,Mumbai,?,4,15837,2026-11-17,Store
+1027,Customer 27,customer27@example.com,Pune,Monitor,1,-999,2026-11-22,Store
+1028,Customer 28,customer28@example.com,Chennai,Headphones,3,4155,2026-11-10,Store
+1029,,customer29@example.com,Bangalore,Phone,4,606,2026-11-24,Store
+1030,Customer 30,customer30@example.com,Pune,Monitor,2,17135,2026-11-04,Store
+1030,Customer 31,customer31@example.com,Pune,Monitor,5,7017,2026-11-05,Store
+1032,Customer 32,customer32@example.com,Pune,Phone,5,17878,2026-11-01,Store
+1033,Customer 33,bad-email,Chennai,Headphones,4,1138,2026-11-04,Store
+1034,Customer 34,customer34@example.com,Pune,Headphones,2,2398,2026-11-08,Store
+1035,Customer 35,customer35@example.com,bangalore ,Laptop,1,16424,2026-11-27,Store
+1036,Customer 36,customer36@example.com,Mumbai,Monitor,2,4707,2026-11-22,Store
+1037,Customer 37,customer37@example.com,Bangalore,Monitor,2,9185,2026-11-17,Store
+1038,Customer 38,customer38@example.com,Chennai,Keyboard,2,18171,2026-11-25,Store
+1039,,customer39@example.com,Delhi,Headphones,4,12736,2026-11-15,Store
+1040,Customer 40,customer40@example.com,Chennai,N/A,1,8623,2026-11-08,Store
+1041,Customer 41,customer41@example.com,Mumbai,Headphones,1,19777,2026-11-18,Store
+1042,Customer 42,customer42@example.com,Delhi,Monitor,2,735,2026-11-03,Store
+1043,Customer 43,customer43@example.com,Mumbai,Phone,1,1529,2026-11-28,Store
+1044,Customer 44,customer44@example.com,Pune,Laptop,5,8298,2026-11-09,Store
+1045,Customer 45,customer45@example.com,delhi ,Phone,5,4835,2026-11-24,Store
+1046,Customer 46,customer46@example.com,Chennai,Monitor,4,8462,2027-01-15,Store
+1046,Customer 47,customer47@example.com,Bangalore,Keyboard,2,3590,2026-11-04,Store
+1048,Customer 48,customer48@example.com,Bangalore,Headphones,4,13970,2026-11-15,Store
+1049,Customer 49,customer49@example.com,Mumbai,Laptop,1,13693,2026-11-24,Store
+1050,Customer 50,customer50@example.com,Pune,Laptop,2,6778,2026-11-07,Store
+1051,Customer 51,customer51@example.com,Chennai,Keyboard,2,14324,2026-11-06,Store
+1052,Customer 52,customer52@example.com,Pune,Keyboard,2,2970,2026-11-15,Store
+1053,Customer 53,customer53@example.com,Chennai,Laptop,1,18213,2026-11-27,Store
+1054,Customer 54,customer54@example.com,Mumbai,Laptop,2,5949,2026-11-14,Store
+1055,Customer 55,customer55@example.com,Bangalore,Keyboard,2,13641,2026-11-02,Store
+1056,Customer 56,customer56@example.com,Delhi,Keyboard,1,13293,2026-11-09,Store
+1057,Customer 57,customer57@example.com,Bangalore,Headphones,4,18711,2026-11-22,Store
+1058,Customer 58,customer58@example.com,Bangalore,Phone,2,10222,2026-11-07,Store
+1059,Customer 59,customer59@example.com,Mumbai,Monitor,5,2497,2026-11-24,Store
+1060,Customer 60,customer60@example.com,Pune,Laptop,1,19642,2026-11-16,Store
+1001,Customer 1,customer1@example.com,Mumbai,Laptop,3,8524,2026-11-08,Store
+1002,Customer 2,customer2@example.com,Delhi,Laptop,5,3348,2026-11-19,Store
+1041,Customer 41,customer41@example.com,Mumbai,Headphones,1,19777,2026-11-18,Store
+1042,Customer 42,customer42@example.com,Delhi,Monitor,2,735,2026-11-03,Store

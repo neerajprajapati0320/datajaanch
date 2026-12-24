@@ -1,0 +1,10 @@
+include README.md CHANGELOG.md LICENSE SECURITY.md MVP-PLAN.md
+include requirements.txt requirements-lock.txt Dockerfile
+include .streamlit/config.toml .streamlit/secrets.toml.example
+recursive-include sample_data *.csv *.py
+recursive-include docs *.png
+recursive-include case_study *.md *.py
+recursive-include benchmarks *.py
+global-exclude *.pyc
+global-exclude __pycache__
+prune .ruff_cache

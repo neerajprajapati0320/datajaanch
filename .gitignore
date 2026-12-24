@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.streamlit/secrets.toml
+*.zip
+.DS_Store
+.ruff_cache/
+.pytest_cache/
+build/
+dist/
+*.egg-info/
+datajaanch_history.db
+*.db
